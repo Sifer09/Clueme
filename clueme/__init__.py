@@ -1,0 +1,1 @@
+"""Clueme desktop assistant."""
